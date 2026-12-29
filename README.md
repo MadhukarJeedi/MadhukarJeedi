@@ -29,7 +29,7 @@
 
 👋 Who am I?
 
-I'm Madhukar Jeedi, an aspiring AI/ML Engineer, Generative AI Developer, and Data Scientist passionate about building intelligent systems that solve real-world problems.
+I'm Madhukar Jeedi, an AI/ML Engineer, Generative AI Developer, and Data Scientist passionate about building intelligent systems that solve real-world problems.
 
 My work spans the complete AI journey:
 
